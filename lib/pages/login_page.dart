@@ -42,7 +42,7 @@ class _LoginPageState extends State<LoginPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Login')),
+      appBar: AppBar(title: const Text('Login Page')),
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
@@ -50,8 +50,8 @@ class _LoginPageState extends State<LoginPage> {
             child: Column(
               children: [
                 SvgPicture.asset(
-                  'assets/images/login_image.svg',
-                  height: 400,
+                  'assets/images/loginpage.svg',
+                  height: 375,
                   semanticsLabel: 'Login Image',
                   fit: BoxFit.cover,
                 ),

@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_auth_login_api/bloc/login_bloc.dart';
+import 'package:flutter_auth_login_api/pages/biodata.dart';
 import 'package:flutter_auth_login_api/routes.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'biodata.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -35,7 +37,16 @@ class HomePage extends StatelessWidget {
         ],
       ),
       body: Center(
-        child: Text('Welcome to Home Page', style: TextStyle(fontSize: 18)),
+        child: ElevatedButton.icon(
+          icon: const Icon(Icons.person),
+          label: const Text('Lihat Profil Saya'),
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => const Biodatapage()),
+            );
+          },
+        ),
       ),
     );
   }
